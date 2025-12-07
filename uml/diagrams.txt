@@ -1,0 +1,36 @@
+
+== Diagrama de Classes (texto) ==
+
+Patient
+- id: Long
+- nome: String
+- cpf: String
+- email: String
+- telefone: String
+- idade: Integer
+- endereco: String
+
+Doctor
+- id: Long
+- nome: String
+- crm: String
+- especialidade: String
+- email: String
+
+Appointment
+- id: Long
+- patient: Patient
+- doctor: Doctor
+- scheduledAt: LocalDateTime
+- status: String
+- observacao: String
+
+MedicalRecord
+- id: Long
+- patient: Patient
+- historico: String
+
+(Relacionamentos)
+Patient 1 --- * Appointment
+Doctor 1 --- * Appointment
+Patient 1 --- * MedicalRecord

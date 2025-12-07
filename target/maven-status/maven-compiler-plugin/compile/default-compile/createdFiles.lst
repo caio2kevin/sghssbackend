@@ -1,0 +1,12 @@
+com\example\sghss\Application.class
+com\example\sghss\model\Appointment.class
+com\example\sghss\model\MedicalRecord.class
+com\example\sghss\service\AppointmentService.class
+com\example\sghss\model\Doctor.class
+com\example\sghss\controller\AppointmentController.class
+com\example\sghss\controller\PatientController.class
+com\example\sghss\service\PatientService.class
+com\example\sghss\model\Patient.class
+com\example\sghss\repository\AppointmentRepository.class
+com\example\sghss\repository\PatientRepository.class
+com\example\sghss\repository\DoctorRepository.class
